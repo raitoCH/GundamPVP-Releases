@@ -1,14 +1,12 @@
 # GundamPVP
 
-Windows 64bit 向けゲーム配布ページです。GitHub アカウントや招待は不要です。
+Windows 64bit 向けの非公式ファンゲームです。
 
-## [最新版をダウンロード](https://github.com/raitoCH/GundamPVP-Releases/releases/latest)
+## 遊び方
 
-1. 最新リリースの **Assets** で `GundamPVP-v番号-win64.zip` を選びます。
-2. ZIP をすべて展開し、`GundamLauncher.exe` を開きます。
-3. 「ゲームを起動」を押します。次回以降、ランチャーから更新できます。
+1. **Releases** の最新バージョンを開き、**Assets** から `GundamPVP-v番号-win64.zip` を選びます。
+2. ZIP をすべて展開し、`GundamLauncher.exe` を起動します。
+3. 「ゲームを起動」を押してください。
 
-「Source code」にはゲーム本体は入っていません。
-v0.1.0 の方は新しい配布 ZIP を別フォルダーに展開し、新しいランチャーを起動してください。
-
-非公式のファンゲームです。
+起動時に最新バージョンを自動確認します。新しいゲームはランチャーからインストールできます。
+ランチャー本体の更新時は、新しい ZIP を別フォルダーに展開してご利用ください。
